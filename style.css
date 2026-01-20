@@ -1,0 +1,168 @@
+/* REMOVE body margin-top */
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+ 
+ /*background-image: url(./images/rox09.jpg);*/
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: linear-gradient(
+  180deg,
+  #0b0b0b,
+  #1a1a1a
+);
+
+  border-bottom: 1px solid #3a3a3a;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: gray;
+}
+
+/* ===== HERO ===== */
+.hero {
+   background:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.75),
+      rgba(0, 0, 0, 0.75)
+    ),
+    url(./images/rox.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white;
+
+  /* PUSH CONTENT DOWN, NOT THE SECTION */
+  padding: 140px 0 100px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero p {
+  opacity: 0.8;
+}
+
+/* BRAND CAROUSEL */
+.brand-carousel .carousel-control-prev-icon,
+.brand-carousel .carousel-control-next-icon {
+  filter: invert(1);
+  opacity: 0.4;
+}
+
+.brand-carousel .carousel-control-prev-icon:hover,
+.brand-carousel .carousel-control-next-icon:hover {
+  opacity: 0.8;
+}
+
+.brand-carousel {
+  background: transparent;
+}
+
+.brand-logo {
+  height: 40px;
+  opacity: 0.6;
+  filter: grayscale(100%);
+  transition: all 0.3s ease;
+}
+
+.brand-logo:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+}
+
+
+
+
+
+/* ===== CAROUSEL ===== */
+.carousel-img {
+  height: 500px;
+  object-fit: cover;
+}
+
+/* ===== SECTION HEADING ===== */
+.section-title {
+  text-align: center;
+  margin: 80px 0 40px;
+}
+
+.section-title h2 {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.section-title p {
+  color: #777;
+}
+
+/* ===== CARDS ===== */
+.car-card {
+  border-radius: 20px;
+  overflow: hidden; 
+  background: #fff;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+  max-width: 320px;
+}
+
+.car-card:hover {
+  transform: translateY(-6px);
+}
+
+.car-image {
+  background: #fff;
+  padding: 30px;
+  text-align: center;
+}
+
+.car-card img {
+  max-width: 100%;
+  height: auto;
+}
+.card-body {
+  background:
+  linear-gradient(
+    180deg,
+    rgba(11, 11, 11, 0.8),
+    rgba(18, 18, 18, 0.8)
+  ),
+  url("./images/rox.png");
+
+  color: #fff;
+  padding: 20px;
+}
+
+.card-body h5 {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  font-size: 0.9rem;
+  color: #cfcfcf;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: linear-gradient(
+  180deg,
+  #0b0b0b,
+  #1a1a1a
+);
+  color: white;
+  padding: 50px 0;
+  border-top: 1px solid gray;
+}
+
+footer h6 {
+  color: white;
+}
